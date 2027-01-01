@@ -841,5 +841,16 @@
    "plus_cryptos": 0,
    "plus_solana": 0
   }
+ },
+ {
+  "date": "2027-01-01T13:48:58Z",
+  "valides": {
+   "reference": 0,
+   "tendance": 0,
+   "stop_securise": 0,
+   "tendance_stop": 0,
+   "plus_cryptos": 0,
+   "plus_solana": 0
+  }
  }
 ]

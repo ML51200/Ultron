@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31T13:17:36Z",
- "heure": "31/12 14h17",
+ "date": "2027-01-01T13:48:58Z",
+ "heure": "01/01 14h48",
  "historique_jours": 90,
  "bougies": {
   "BTC": 2159,
@@ -31,37 +31,37 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 82,
-      "fiabilite": 0.4146341463414634,
-      "esperance_pct": -0.4553906089750772
+      "n": 83,
+      "fiabilite": 0.42168674698795183,
+      "esperance_pct": -0.44913257485125785
      },
      "controle": {
-      "n": 59,
-      "fiabilite": 0.4915254237288136,
-      "esperance_pct": -0.41155368751920907,
+      "n": 58,
+      "fiabilite": 0.4827586206896552,
+      "esperance_pct": -0.41975334115405627,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "41 % de réussite sur 82 cas, gain moyen −0,46 %"
+     "texte": "42 % de réussite sur 83 cas, gain moyen −0,45 %"
     },
     {
      "id": "repli",
      "nom": "Repli dans la tendance",
      "nouveau": false,
      "apprentissage": {
-      "r": 1.0,
-      "n": 105,
-      "fiabilite": 0.49523809523809526,
-      "esperance_pct": -0.19894509710766584
+      "r": 0.75,
+      "n": 106,
+      "fiabilite": 0.4811320754716981,
+      "esperance_pct": -0.3030493811298852
      },
      "controle": {
-      "n": 120,
-      "fiabilite": 0.525,
-      "esperance_pct": -0.33888845659578176,
+      "n": 114,
+      "fiabilite": 0.6052631578947368,
+      "esperance_pct": -0.2584002566397965,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "50 % de réussite sur 105 cas, gain moyen −0,20 %"
+     "texte": "48 % de réussite sur 106 cas, gain moyen −0,30 %"
     },
     {
      "id": "cassure",
@@ -69,18 +69,18 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 91,
-      "fiabilite": 0.4835164835164835,
-      "esperance_pct": -0.4994575489754371
+      "n": 86,
+      "fiabilite": 0.47674418604651164,
+      "esperance_pct": -0.5026513863241047
      },
      "controle": {
-      "n": 68,
-      "fiabilite": 0.6617647058823529,
-      "esperance_pct": -0.23163750006693826,
+      "n": 71,
+      "fiabilite": 0.6338028169014085,
+      "esperance_pct": -0.3657964458336474,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "48 % de réussite sur 91 cas, gain moyen −0,50 %"
+     "texte": "48 % de réussite sur 86 cas, gain moyen −0,50 %"
     },
     {
      "id": "rebond",
@@ -103,7 +103,7 @@
     }
    ],
    "nb_valides": 0,
-   "meilleur_controle_pct": -0.23163750006693826
+   "meilleur_controle_pct": -0.2584002566397965
   },
   {
    "id": "tendance",
@@ -120,38 +120,38 @@
      "nom": "Balayage + reprise",
      "nouveau": false,
      "apprentissage": {
-      "r": 0.5,
-      "n": 1,
-      "fiabilite": 0.0,
-      "esperance_pct": -0.7776920717234903
+      "r": 2.0,
+      "n": 2,
+      "fiabilite": 0.5,
+      "esperance_pct": 0.1885324217256068
      },
      "controle": {
-      "n": 10,
-      "fiabilite": 0.4,
-      "esperance_pct": -0.6358210627059102,
+      "n": 9,
+      "fiabilite": 0.2222222222222222,
+      "esperance_pct": -0.7224301997480413,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "0 % de réussite sur 1 cas, gain moyen −0,78 %"
+     "texte": "50 % de réussite sur 2 cas, gain moyen 0,19 %"
     },
     {
      "id": "repli",
      "nom": "Repli dans la tendance",
      "nouveau": false,
      "apprentissage": {
-      "r": 1.0,
-      "n": 18,
-      "fiabilite": 0.4444444444444444,
-      "esperance_pct": -0.20592438537622776
+      "r": 0.75,
+      "n": 33,
+      "fiabilite": 0.42424242424242425,
+      "esperance_pct": -0.5130327171796024
      },
      "controle": {
-      "n": 91,
-      "fiabilite": 0.5604395604395604,
-      "esperance_pct": -0.2301948674502537,
+      "n": 85,
+      "fiabilite": 0.6705882352941176,
+      "esperance_pct": -0.07853702238701796,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "44 % de réussite sur 18 cas, gain moyen −0,21 %"
+     "texte": "42 % de réussite sur 33 cas, gain moyen −0,51 %"
     },
     {
      "id": "cassure",
@@ -159,18 +159,18 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 33,
-      "fiabilite": 0.48484848484848486,
-      "esperance_pct": -0.451481409622403
+      "n": 32,
+      "fiabilite": 0.5,
+      "esperance_pct": -0.4210327138559671
      },
      "controle": {
-      "n": 43,
-      "fiabilite": 0.5813953488372093,
-      "esperance_pct": -0.4171948383193352,
+      "n": 46,
+      "fiabilite": 0.5434782608695652,
+      "esperance_pct": -0.61216468907323,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "48 % de réussite sur 33 cas, gain moyen −0,45 %"
+     "texte": "50 % de réussite sur 32 cas, gain moyen −0,42 %"
     },
     {
      "id": "rebond",
@@ -193,7 +193,7 @@
     }
    ],
    "nb_valides": 0,
-   "meilleur_controle_pct": -0.2301948674502537
+   "meilleur_controle_pct": -0.07853702238701796
   },
   {
    "id": "stop_securise",
@@ -211,37 +211,37 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 82,
-      "fiabilite": 0.2926829268292683,
-      "esperance_pct": -0.2784718215546138
+      "n": 83,
+      "fiabilite": 0.30120481927710846,
+      "esperance_pct": -0.27434533908646275
      },
      "controle": {
-      "n": 59,
-      "fiabilite": 0.3050847457627119,
-      "esperance_pct": -0.43451920397023025,
+      "n": 58,
+      "fiabilite": 0.29310344827586204,
+      "esperance_pct": -0.44311481478526743,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "29 % de réussite sur 82 cas, gain moyen −0,28 %"
+     "texte": "30 % de réussite sur 83 cas, gain moyen −0,27 %"
     },
     {
      "id": "repli",
      "nom": "Repli dans la tendance",
      "nouveau": false,
      "apprentissage": {
-      "r": 1.5,
-      "n": 105,
-      "fiabilite": 0.2571428571428571,
-      "esperance_pct": -0.16283166041829933
+      "r": 0.75,
+      "n": 106,
+      "fiabilite": 0.27358490566037735,
+      "esperance_pct": -0.22881454241803967
      },
      "controle": {
-      "n": 120,
-      "fiabilite": 0.35833333333333334,
-      "esperance_pct": -0.19841370018779153,
+      "n": 115,
+      "fiabilite": 0.4,
+      "esperance_pct": -0.14970715082249533,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "26 % de réussite sur 105 cas, gain moyen −0,16 %"
+     "texte": "27 % de réussite sur 106 cas, gain moyen −0,23 %"
     },
     {
      "id": "cassure",
@@ -249,18 +249,18 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 91,
-      "fiabilite": 0.15384615384615385,
-      "esperance_pct": -0.34717462664527615
+      "n": 86,
+      "fiabilite": 0.16279069767441862,
+      "esperance_pct": -0.33348076663713794
      },
      "controle": {
-      "n": 68,
-      "fiabilite": 0.4264705882352941,
-      "esperance_pct": -0.17670493795834474,
+      "n": 71,
+      "fiabilite": 0.4084507042253521,
+      "esperance_pct": -0.2637902709517039,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "15 % de réussite sur 91 cas, gain moyen −0,35 %"
+     "texte": "16 % de réussite sur 86 cas, gain moyen −0,33 %"
     },
     {
      "id": "rebond",
@@ -283,7 +283,7 @@
     }
    ],
    "nb_valides": 0,
-   "meilleur_controle_pct": -0.17670493795834474
+   "meilleur_controle_pct": -0.14970715082249533
   },
   {
    "id": "tendance_stop",
@@ -300,38 +300,38 @@
      "nom": "Balayage + reprise",
      "nouveau": false,
      "apprentissage": {
-      "r": 0.5,
-      "n": 1,
-      "fiabilite": 0.0,
-      "esperance_pct": -0.7776920717234903
+      "r": 2.0,
+      "n": 2,
+      "fiabilite": 0.5,
+      "esperance_pct": 0.1885324217256068
      },
      "controle": {
-      "n": 10,
-      "fiabilite": 0.2,
-      "esperance_pct": -0.4936919637505133,
+      "n": 9,
+      "fiabilite": 0.2222222222222222,
+      "esperance_pct": -0.7224301997480413,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "0 % de réussite sur 1 cas, gain moyen −0,78 %"
+     "texte": "50 % de réussite sur 2 cas, gain moyen 0,19 %"
     },
     {
      "id": "repli",
      "nom": "Repli dans la tendance",
      "nouveau": false,
      "apprentissage": {
-      "r": 1.5,
-      "n": 18,
-      "fiabilite": 0.2777777777777778,
-      "esperance_pct": -0.17929602540144185
+      "r": 0.75,
+      "n": 33,
+      "fiabilite": 0.24242424242424243,
+      "esperance_pct": -0.470431155402056
      },
      "controle": {
-      "n": 91,
-      "fiabilite": 0.37362637362637363,
-      "esperance_pct": -0.08752467614214544,
+      "n": 86,
+      "fiabilite": 0.4418604651162791,
+      "esperance_pct": -0.0929886532524753,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "28 % de réussite sur 18 cas, gain moyen −0,18 %"
+     "texte": "24 % de réussite sur 33 cas, gain moyen −0,47 %"
     },
     {
      "id": "cassure",
@@ -339,18 +339,18 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 33,
-      "fiabilite": 0.21212121212121213,
-      "esperance_pct": -0.33581129786041275
+      "n": 32,
+      "fiabilite": 0.21875,
+      "esperance_pct": -0.34630540091855067
      },
      "controle": {
-      "n": 43,
-      "fiabilite": 0.3488372093023256,
-      "esperance_pct": -0.269140834713718,
+      "n": 46,
+      "fiabilite": 0.32608695652173914,
+      "esperance_pct": -0.39752672498029146,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "21 % de réussite sur 33 cas, gain moyen −0,34 %"
+     "texte": "22 % de réussite sur 32 cas, gain moyen −0,35 %"
     },
     {
      "id": "rebond",
@@ -373,7 +373,7 @@
     }
    ],
    "nb_valides": 0,
-   "meilleur_controle_pct": -0.08752467614214544
+   "meilleur_controle_pct": -0.0929886532524753
   },
   {
    "id": "plus_cryptos",
@@ -392,37 +392,37 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 109,
-      "fiabilite": 0.41284403669724773,
-      "esperance_pct": -0.47900936475339656
+      "n": 110,
+      "fiabilite": 0.41818181818181815,
+      "esperance_pct": -0.47407267758925725
      },
      "controle": {
-      "n": 87,
-      "fiabilite": 0.47126436781609193,
-      "esperance_pct": -0.43080108984649035,
+      "n": 86,
+      "fiabilite": 0.46511627906976744,
+      "esperance_pct": -0.43655489581333246,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "41 % de réussite sur 109 cas, gain moyen −0,48 %"
+     "texte": "42 % de réussite sur 110 cas, gain moyen −0,47 %"
     },
     {
      "id": "repli",
      "nom": "Repli dans la tendance",
      "nouveau": false,
      "apprentissage": {
-      "r": 0.75,
-      "n": 139,
-      "fiabilite": 0.5035971223021583,
-      "esperance_pct": -0.2726126616705818
+      "r": 0.5,
+      "n": 141,
+      "fiabilite": 0.49645390070921985,
+      "esperance_pct": -0.30708045341640167
      },
      "controle": {
-      "n": 158,
-      "fiabilite": 0.5379746835443038,
-      "esperance_pct": -0.387390474516605,
+      "n": 152,
+      "fiabilite": 0.5723684210526315,
+      "esperance_pct": -0.34089418532226856,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "50 % de réussite sur 139 cas, gain moyen −0,27 %"
+     "texte": "50 % de réussite sur 141 cas, gain moyen −0,31 %"
     },
     {
      "id": "cassure",
@@ -430,18 +430,18 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 127,
-      "fiabilite": 0.48031496062992124,
-      "esperance_pct": -0.5503756108722695
+      "n": 122,
+      "fiabilite": 0.4672131147540984,
+      "esperance_pct": -0.570143704292825
      },
      "controle": {
-      "n": 88,
-      "fiabilite": 0.6704545454545454,
-      "esperance_pct": -0.22064224665150392,
+      "n": 91,
+      "fiabilite": 0.6483516483516484,
+      "esperance_pct": -0.342225996458971,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "48 % de réussite sur 127 cas, gain moyen −0,55 %"
+     "texte": "47 % de réussite sur 122 cas, gain moyen −0,57 %"
     },
     {
      "id": "rebond",
@@ -464,7 +464,7 @@
     }
    ],
    "nb_valides": 0,
-   "meilleur_controle_pct": -0.22064224665150392
+   "meilleur_controle_pct": -0.34089418532226856
   },
   {
    "id": "plus_solana",
@@ -482,37 +482,37 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 82,
-      "fiabilite": 0.4146341463414634,
-      "esperance_pct": -0.4553906089750772
+      "n": 83,
+      "fiabilite": 0.42168674698795183,
+      "esperance_pct": -0.44913257485125785
      },
      "controle": {
-      "n": 59,
-      "fiabilite": 0.4915254237288136,
-      "esperance_pct": -0.41155368751920907,
+      "n": 58,
+      "fiabilite": 0.4827586206896552,
+      "esperance_pct": -0.41975334115405627,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "41 % de réussite sur 82 cas, gain moyen −0,46 %"
+     "texte": "42 % de réussite sur 83 cas, gain moyen −0,45 %"
     },
     {
      "id": "repli",
      "nom": "Repli dans la tendance",
      "nouveau": false,
      "apprentissage": {
-      "r": 1.0,
-      "n": 105,
-      "fiabilite": 0.49523809523809526,
-      "esperance_pct": -0.19894509710766584
+      "r": 0.75,
+      "n": 106,
+      "fiabilite": 0.4811320754716981,
+      "esperance_pct": -0.3030493811298852
      },
      "controle": {
-      "n": 120,
-      "fiabilite": 0.525,
-      "esperance_pct": -0.33888845659578176,
+      "n": 114,
+      "fiabilite": 0.6052631578947368,
+      "esperance_pct": -0.2584002566397965,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "50 % de réussite sur 105 cas, gain moyen −0,20 %"
+     "texte": "48 % de réussite sur 106 cas, gain moyen −0,30 %"
     },
     {
      "id": "cassure",
@@ -520,18 +520,18 @@
      "nouveau": false,
      "apprentissage": {
       "r": 0.5,
-      "n": 91,
-      "fiabilite": 0.4835164835164835,
-      "esperance_pct": -0.4994575489754371
+      "n": 86,
+      "fiabilite": 0.47674418604651164,
+      "esperance_pct": -0.5026513863241047
      },
      "controle": {
-      "n": 68,
-      "fiabilite": 0.6617647058823529,
-      "esperance_pct": -0.23163750006693826,
+      "n": 71,
+      "fiabilite": 0.6338028169014085,
+      "esperance_pct": -0.3657964458336474,
       "ok": false
      },
      "verdict": "refusé",
-     "texte": "48 % de réussite sur 91 cas, gain moyen −0,50 %"
+     "texte": "48 % de réussite sur 86 cas, gain moyen −0,50 %"
     },
     {
      "id": "rebond",
@@ -554,7 +554,7 @@
     }
    ],
    "nb_valides": 0,
-   "meilleur_controle_pct": -0.23163750006693826
+   "meilleur_controle_pct": -0.2584002566397965
   }
  ],
  "conclusion": [
